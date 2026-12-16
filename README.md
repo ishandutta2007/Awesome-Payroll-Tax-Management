@@ -75,7 +75,7 @@ The **global payroll & HR software market** was valued at **~$32.8B in 2023** an
 
 ## Open-Source GitHub Projects
 
-| Project | Stars | License | Jurisdiction | Description |
+| Project | GitHub_Stars | License | Jurisdiction | Description |
 |---------|-------|---------|--------------|-------------|
 | **[Frappe HR + India Payroll](https://github.com/frappe/hrms)** | <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Stars"/></a> | GPL-3.0 | 🇮🇳 India | Open-source HR and payroll platform with **income tax slabs, salary structures, and payroll runs**. The **India Payroll** extension adds statutory compliance: **EPF** (with ECR export), **ESI**, **Professional Tax** (state-wise slabs including Maharashtra's February charge and women exemption thresholds), **Labour Welfare Fund**, **TDS** (new and old regimes, Form 24Q e-filing via Sandbox API, Form 16), and a **Tax Regime Selector** comparing old vs. new side by side. **Best for**: Indian businesses wanting open-source statutory payroll with compliance reports and returns. |
 | **[Euron Open HRMS](https://github.com/euron-sde-team/euron-open-hrms)** | <a href="https://github.com/euron-sde-team/euron-open-hrms/stargazers"><img src="https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white" alt="Stars"/></a> | MIT | 🌍 24 countries (119 selectable) | Open-source **multi-tenant HRMS** with **payroll for 24 countries** (India, US, UK in depth) plus a generic engine making 119 countries selectable. Features country rule packs, salary structures, professional tax, gratuity, exit pay proration, payslip PDFs with QR verification, and pay-run history. **Best for**: organizations wanting multi-country payroll in a self-hosted platform. |
@@ -87,8 +87,8 @@ The **global payroll & HR software market** was valued at **~$32.8B in 2023** an
 | **[PyRoll Engine](https://github.com/your-repo/pyroll)** | <a href="https://github.com/your-repo/pyroll/stargazers"><img src="https://img.shields.io/github/stars/your-repo/pyroll?style=social&color=white" alt="Stars"/></a> | MIT | Generic | Lightweight Python/Tkinter desktop payroll calculator computing gross, tax, deductions, bonus, and net pay; Redis or in-memory storage. **Best for**: simple desktop payroll calculation, not statutory compliance. |
 | **[Pay Check Mate](https://github.com/your-repo/pay-check-mate)** | <a href="https://github.com/your-repo/pay-check-mate/stargazers"><img src="https://img.shields.io/github/stars/your-repo/pay-check-mate?style=social&color=white" alt="Stars"/></a> | GPL-2.0+ | Generic (WP) | WordPress plugin with unlimited employees, payslip generation, payroll register, and payroll ledger. **Best for**: WordPress-based small businesses wanting basic payroll records. |
 
-> **Table sorted by GitHub Stars — Descending**  
-> Star badges link directly to each repository's stargazers page. Click to see who starred!
+> **Table sorted by GitHub_Stars — Descending**  
+> Stars_Badges link directly to each repository's stargazers page. Click to see who starred!
 
 ### Additional Open-Source Resources
 
